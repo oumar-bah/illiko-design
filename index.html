@@ -1,0 +1,783 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Illiko Design — Agence créative spécialisée en logos, branding, plaques et supports print premium." />
+  <meta name="keywords" content="design, logo, branding, plaques, flyers, cartes de visite, identité visuelle" />
+  <meta property="og:title" content="Illiko Design — Créations visuelles premium" />
+  <meta property="og:description" content="Logos, branding, plaques et supports print créés avec passion." />
+  <meta property="og:type" content="website" />
+  <title>Illiko Design — Créations visuelles premium</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════
+       NAVIGATION
+  ═══════════════════════════════════════ -->
+  <nav class="nav" id="nav" aria-label="Navigation principale">
+    <div class="nav__inner container">
+      <a href="#hero" class="nav__logo" aria-label="Illiko Design — Accueil">
+        <span class="nav__logo-text">ILLIKO</span>
+        <span class="nav__logo-dot"></span>
+        <span class="nav__logo-sub">DESIGN</span>
+      </a>
+
+      <button class="nav__toggle" id="navToggle" aria-label="Menu" aria-expanded="false" aria-controls="navMenu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav__menu" id="navMenu" role="menubar">
+        <li role="none"><a href="#services" class="nav__link" role="menuitem">Services</a></li>
+        <li role="none"><a href="#portfolio" class="nav__link" role="menuitem">Portfolio</a></li>
+        <li role="none"><a href="#about" class="nav__link" role="menuitem">À propos</a></li>
+        <li role="none"><a href="#testimonials" class="nav__link" role="menuitem">Avis</a></li>
+        <li role="none"><a href="#contact" class="nav__link nav__link--cta" role="menuitem">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ═══════════════════════════════════════
+       HERO
+  ═══════════════════════════════════════ -->
+  <section class="hero" id="hero" aria-labelledby="heroTitle">
+    <div class="hero__bg" aria-hidden="true">
+      <div class="hero__bg-grid"></div>
+      <div class="hero__bg-glow hero__bg-glow--1"></div>
+      <div class="hero__bg-glow hero__bg-glow--2"></div>
+    </div>
+
+    <div class="hero__inner container">
+      <div class="hero__badge reveal" aria-hidden="true">
+        <span class="hero__badge-dot"></span>
+        Agence créative premium
+      </div>
+
+      <h1 class="hero__title reveal reveal--delay-1" id="heroTitle">
+        Votre vision,<br />
+        <span class="hero__title-gradient">notre signature.</span>
+      </h1>
+
+      <p class="hero__subtitle reveal reveal--delay-2">
+        Logos iconiques, identités fortes, supports print impeccables.<br class="hero__br" />
+        Illiko Design crée des visuels qui marquent les esprits.
+      </p>
+
+      <div class="hero__actions reveal reveal--delay-3">
+        <a href="#contact" class="btn btn--primary">
+          <span>Demander un devis</span>
+          <svg class="btn__arrow" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M10.293 3.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z" clip-rule="evenodd"/></svg>
+        </a>
+        <a href="#portfolio" class="btn btn--ghost">Voir nos créations</a>
+      </div>
+
+      <div class="hero__stats reveal reveal--delay-4" aria-label="Statistiques">
+        <div class="hero__stat">
+          <span class="hero__stat-number" data-count="150">0</span><span class="hero__stat-suffix">+</span>
+          <span class="hero__stat-label">Clients satisfaits</span>
+        </div>
+        <div class="hero__stat-divider" aria-hidden="true"></div>
+        <div class="hero__stat">
+          <span class="hero__stat-number" data-count="300">0</span><span class="hero__stat-suffix">+</span>
+          <span class="hero__stat-label">Projets livrés</span>
+        </div>
+        <div class="hero__stat-divider" aria-hidden="true"></div>
+        <div class="hero__stat">
+          <span class="hero__stat-number" data-count="5">0</span><span class="hero__stat-suffix">★</span>
+          <span class="hero__stat-label">Note moyenne</span>
+        </div>
+      </div>
+    </div>
+
+    <a href="#services" class="hero__scroll" aria-label="Défiler vers les services">
+      <span class="hero__scroll-line"></span>
+      <span class="hero__scroll-text">Scroll</span>
+    </a>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       SERVICES
+  ═══════════════════════════════════════ -->
+  <section class="services section" id="services" aria-labelledby="servicesTitle">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Ce que nous faisons</span>
+        <h2 class="section-title" id="servicesTitle">Services <span class="gradient-text">premium</span></h2>
+        <p class="section-subtitle">Des créations sur mesure qui reflètent votre identité et démarquent votre marque.</p>
+      </div>
+
+      <div class="services__grid">
+
+        <article class="service-card reveal" data-delay="0">
+          <div class="service-card__icon" aria-hidden="true">
+            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="24" cy="24" r="20" stroke="url(#sg1)" stroke-width="2"/>
+              <path d="M24 14l3.09 6.26L34 21.27l-5 4.87 1.18 6.86L24 29.77l-6.18 3.23L19 26.14l-5-4.87 6.91-1.01L24 14z" fill="url(#sg1)"/>
+              <defs><linearGradient id="sg1" x1="4" y1="4" x2="44" y2="44" gradientUnits="userSpaceOnUse"><stop stop-color="#c0392b"/><stop offset="1" stop-color="#e67e22"/></linearGradient></defs>
+            </svg>
+          </div>
+          <h3 class="service-card__title">Création de Logo</h3>
+          <p class="service-card__desc">Un logo unique, mémorable et vectoriel qui incarne votre marque. Fourni en tous formats.</p>
+          <ul class="service-card__features">
+            <li>Concept original & exclusif</li>
+            <li>3 propositions + révisions</li>
+            <li>Formats SVG, PNG, PDF</li>
+          </ul>
+          <a href="#contact" class="service-card__link">Commander <span aria-hidden="true">→</span></a>
+        </article>
+
+        <article class="service-card reveal" data-delay="100">
+          <div class="service-card__icon" aria-hidden="true">
+            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="6" y="10" width="36" height="28" rx="3" stroke="url(#sg2)" stroke-width="2"/>
+              <path d="M6 18h36M14 10v28" stroke="url(#sg2)" stroke-width="2" stroke-linecap="round"/>
+              <path d="M22 28h14M22 33h10" stroke="url(#sg2)" stroke-width="1.5" stroke-linecap="round"/>
+              <defs><linearGradient id="sg2" x1="6" y1="10" x2="42" y2="38" gradientUnits="userSpaceOnUse"><stop stop-color="#c0392b"/><stop offset="1" stop-color="#e67e22"/></linearGradient></defs>
+            </svg>
+          </div>
+          <h3 class="service-card__title">Plaques & Enseignes</h3>
+          <p class="service-card__desc">Des plaques professionnelles et enseignes percutantes pour votre commerce ou entreprise.</p>
+          <ul class="service-card__features">
+            <li>Design personnalisé</li>
+            <li>Fichiers prêts à graver/imprimer</li>
+            <li>Formats multiples</li>
+          </ul>
+          <a href="#contact" class="service-card__link">Commander <span aria-hidden="true">→</span></a>
+        </article>
+
+        <article class="service-card reveal" data-delay="200">
+          <div class="service-card__icon" aria-hidden="true">
+            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M8 36V12l16-4 16 4v24l-16 4L8 36z" stroke="url(#sg3)" stroke-width="2" stroke-linejoin="round"/>
+              <path d="M24 8v32M8 12l16 4 16-4" stroke="url(#sg3)" stroke-width="2" stroke-linecap="round"/>
+              <defs><linearGradient id="sg3" x1="8" y1="8" x2="40" y2="40" gradientUnits="userSpaceOnUse"><stop stop-color="#c0392b"/><stop offset="1" stop-color="#e67e22"/></linearGradient></defs>
+            </svg>
+          </div>
+          <h3 class="service-card__title">Identité Visuelle & Branding</h3>
+          <p class="service-card__desc">Charte graphique complète : couleurs, typographies, templates — une cohérence sur tous vos supports.</p>
+          <ul class="service-card__features">
+            <li>Logo + charte complète</li>
+            <li>Palette & typographie</li>
+            <li>Guide de marque</li>
+          </ul>
+          <a href="#contact" class="service-card__link">Commander <span aria-hidden="true">→</span></a>
+        </article>
+
+        <article class="service-card reveal" data-delay="0">
+          <div class="service-card__icon" aria-hidden="true">
+            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="6" y="8" width="24" height="32" rx="2" stroke="url(#sg4)" stroke-width="2"/>
+              <rect x="18" y="18" width="24" height="22" rx="2" stroke="url(#sg4)" stroke-width="2"/>
+              <path d="M12 16h12M12 22h12M12 28h8" stroke="url(#sg4)" stroke-width="1.5" stroke-linecap="round"/>
+              <defs><linearGradient id="sg4" x1="6" y1="8" x2="42" y2="40" gradientUnits="userSpaceOnUse"><stop stop-color="#c0392b"/><stop offset="1" stop-color="#e67e22"/></linearGradient></defs>
+            </svg>
+          </div>
+          <h3 class="service-card__title">Flyers & Cartes de visite</h3>
+          <p class="service-card__desc">Supports print impeccables : flyers, cartes, affiches et brochures au design accrocheur.</p>
+          <ul class="service-card__features">
+            <li>Prêt pour impression</li>
+            <li>Fichiers HD avec fonds perdus</li>
+            <li>Recto/verso disponible</li>
+          </ul>
+          <a href="#contact" class="service-card__link">Commander <span aria-hidden="true">→</span></a>
+        </article>
+
+        <article class="service-card service-card--featured reveal" data-delay="100">
+          <div class="service-card__badge" aria-label="Recommandé">⭐ Populaire</div>
+          <div class="service-card__icon" aria-hidden="true">
+            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M24 6l4 8h9l-7 6 3 9-9-5-9 5 3-9-7-6h9l4-8z" stroke="url(#sg5)" stroke-width="2" stroke-linejoin="round" fill="none"/>
+              <circle cx="24" cy="24" r="18" stroke="url(#sg5)" stroke-width="1" stroke-dasharray="3 3"/>
+              <defs><linearGradient id="sg5" x1="6" y1="6" x2="42" y2="42" gradientUnits="userSpaceOnUse"><stop stop-color="#c0392b"/><stop offset="1" stop-color="#e67e22"/></linearGradient></defs>
+            </svg>
+          </div>
+          <h3 class="service-card__title">Création Sur Mesure</h3>
+          <p class="service-card__desc">Vous avez un projet unique ? Bannières, mockups, illustrations, supports digitaux — nous créons tout.</p>
+          <ul class="service-card__features">
+            <li>Brief personnalisé</li>
+            <li>Suivi dédié</li>
+            <li>Révisions illimitées</li>
+          </ul>
+          <a href="#contact" class="service-card__link">Discutons-en <span aria-hidden="true">→</span></a>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       PORTFOLIO
+  ═══════════════════════════════════════ -->
+  <section class="portfolio section section--dark" id="portfolio" aria-labelledby="portfolioTitle">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Nos réalisations</span>
+        <h2 class="section-title" id="portfolioTitle">Portfolio <span class="gradient-text">créatif</span></h2>
+        <p class="section-subtitle">Un aperçu de nos meilleures créations pour des clients de tous secteurs.</p>
+      </div>
+
+      <div class="portfolio__filters reveal" role="tablist" aria-label="Filtres portfolio">
+        <button class="portfolio__filter portfolio__filter--active" data-filter="all" role="tab" aria-selected="true">Tous</button>
+        <button class="portfolio__filter" data-filter="logo" role="tab" aria-selected="false">Logos</button>
+        <button class="portfolio__filter" data-filter="branding" role="tab" aria-selected="false">Branding</button>
+        <button class="portfolio__filter" data-filter="print" role="tab" aria-selected="false">Print</button>
+        <button class="portfolio__filter" data-filter="plaque" role="tab" aria-selected="false">Plaques</button>
+      </div>
+
+      <div class="portfolio__grid" id="portfolioGrid">
+
+        <article class="portfolio__item reveal" data-category="logo" role="tabpanel">
+          <div class="portfolio__item-inner">
+            <div class="portfolio__item-visual" style="background: linear-gradient(135deg, #1a0a0a 0%, #3d1010 50%, #7a2010 100%);" aria-hidden="true">
+              <div class="portfolio__item-mockup logo-mockup">
+                <span class="logo-mockup__letter">L</span>
+                <span class="logo-mockup__brand">LUXE CO.</span>
+              </div>
+            </div>
+            <div class="portfolio__item-overlay">
+              <div class="portfolio__item-info">
+                <span class="portfolio__item-cat">Logo</span>
+                <h3 class="portfolio__item-title">Luxe Co. — Identité</h3>
+              </div>
+              <button class="portfolio__item-zoom" aria-label="Agrandir — Luxe Co. Identité" data-index="0">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <article class="portfolio__item reveal" data-category="branding" role="tabpanel">
+          <div class="portfolio__item-inner">
+            <div class="portfolio__item-visual" style="background: linear-gradient(135deg, #0d0d1a 0%, #1a1040 50%, #3010a0 100%);" aria-hidden="true">
+              <div class="portfolio__item-mockup brand-mockup">
+                <div class="brand-mockup__bar brand-mockup__bar--1"></div>
+                <div class="brand-mockup__bar brand-mockup__bar--2"></div>
+                <div class="brand-mockup__bar brand-mockup__bar--3"></div>
+                <span class="brand-mockup__name">NOVA BRAND</span>
+              </div>
+            </div>
+            <div class="portfolio__item-overlay">
+              <div class="portfolio__item-info">
+                <span class="portfolio__item-cat">Branding</span>
+                <h3 class="portfolio__item-title">Nova Brand — Charte</h3>
+              </div>
+              <button class="portfolio__item-zoom" aria-label="Agrandir — Nova Brand Charte" data-index="1">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <article class="portfolio__item reveal" data-category="print" role="tabpanel">
+          <div class="portfolio__item-inner">
+            <div class="portfolio__item-visual" style="background: linear-gradient(135deg, #0a1a0a 0%, #103d10 50%, #208020 100%);" aria-hidden="true">
+              <div class="portfolio__item-mockup card-mockup">
+                <div class="card-mockup__card">
+                  <div class="card-mockup__dot"></div>
+                  <span class="card-mockup__name">John D.</span>
+                  <span class="card-mockup__role">CEO</span>
+                </div>
+              </div>
+            </div>
+            <div class="portfolio__item-overlay">
+              <div class="portfolio__item-info">
+                <span class="portfolio__item-cat">Print</span>
+                <h3 class="portfolio__item-title">Carte de visite premium</h3>
+              </div>
+              <button class="portfolio__item-zoom" aria-label="Agrandir — Carte de visite premium" data-index="2">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <article class="portfolio__item reveal" data-category="plaque" role="tabpanel">
+          <div class="portfolio__item-inner">
+            <div class="portfolio__item-visual" style="background: linear-gradient(135deg, #1a1000 0%, #3d2800 50%, #7a5000 100%);" aria-hidden="true">
+              <div class="portfolio__item-mockup plaque-mockup">
+                <div class="plaque-mockup__plate">
+                  <span class="plaque-mockup__text">CABINET<br/>MÉDICAL</span>
+                </div>
+              </div>
+            </div>
+            <div class="portfolio__item-overlay">
+              <div class="portfolio__item-info">
+                <span class="portfolio__item-cat">Plaque</span>
+                <h3 class="portfolio__item-title">Plaque cabinet médical</h3>
+              </div>
+              <button class="portfolio__item-zoom" aria-label="Agrandir — Plaque cabinet médical" data-index="3">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <article class="portfolio__item reveal" data-category="logo" role="tabpanel">
+          <div class="portfolio__item-inner">
+            <div class="portfolio__item-visual" style="background: linear-gradient(135deg, #0d0000 0%, #3d0000 50%, #c0392b 100%);" aria-hidden="true">
+              <div class="portfolio__item-mockup logo-mockup logo-mockup--alt">
+                <span class="logo-mockup__letter">A</span>
+                <span class="logo-mockup__brand">APEX™</span>
+              </div>
+            </div>
+            <div class="portfolio__item-overlay">
+              <div class="portfolio__item-info">
+                <span class="portfolio__item-cat">Logo</span>
+                <h3 class="portfolio__item-title">Apex — Logo moderne</h3>
+              </div>
+              <button class="portfolio__item-zoom" aria-label="Agrandir — Apex Logo moderne" data-index="4">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <article class="portfolio__item reveal" data-category="branding" role="tabpanel">
+          <div class="portfolio__item-inner">
+            <div class="portfolio__item-visual" style="background: linear-gradient(135deg, #1a0010 0%, #40003a 50%, #800070 100%);" aria-hidden="true">
+              <div class="portfolio__item-mockup brand-mockup brand-mockup--alt">
+                <div class="brand-mockup__circle"></div>
+                <span class="brand-mockup__name">VIOLET<br/>STUDIO</span>
+              </div>
+            </div>
+            <div class="portfolio__item-overlay">
+              <div class="portfolio__item-info">
+                <span class="portfolio__item-cat">Branding</span>
+                <h3 class="portfolio__item-title">Violet Studio — Identité</h3>
+              </div>
+              <button class="portfolio__item-zoom" aria-label="Agrandir — Violet Studio Identité" data-index="5">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
+              </button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <div class="portfolio__cta reveal">
+        <p>Vous avez un projet en tête ?</p>
+        <a href="#contact" class="btn btn--primary">Parlons de votre projet</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       ABOUT
+  ═══════════════════════════════════════ -->
+  <section class="about section" id="about" aria-labelledby="aboutTitle">
+    <div class="container">
+      <div class="about__inner">
+        <div class="about__content reveal">
+          <span class="section-tag">Notre histoire</span>
+          <h2 class="section-title" id="aboutTitle">Design avec <span class="gradient-text">intention</span></h2>
+          <p class="about__text">
+            Illiko Design est une agence créative fondée avec une vision simple : <strong>chaque entreprise mérite une identité visuelle à la hauteur de ses ambitions.</strong>
+          </p>
+          <p class="about__text">
+            Nous travaillons avec des entrepreneurs, des PME et des grandes marques pour créer des visuels qui racontent leur histoire, inspirent confiance et font la différence.
+          </p>
+          <div class="about__values" aria-label="Nos valeurs">
+            <div class="about__value">
+              <span class="about__value-icon" aria-hidden="true">◆</span>
+              <div>
+                <strong>Excellence</strong>
+                <span>Chaque pixel compte</span>
+              </div>
+            </div>
+            <div class="about__value">
+              <span class="about__value-icon" aria-hidden="true">◆</span>
+              <div>
+                <strong>Réactivité</strong>
+                <span>Livraison rapide garantie</span>
+              </div>
+            </div>
+            <div class="about__value">
+              <span class="about__value-icon" aria-hidden="true">◆</span>
+              <div>
+                <strong>Originalité</strong>
+                <span>Créations 100% uniques</span>
+              </div>
+            </div>
+          </div>
+          <a href="#contact" class="btn btn--primary">Travailler avec nous</a>
+        </div>
+
+        <div class="about__visual reveal reveal--right" aria-hidden="true">
+          <div class="about__card about__card--main">
+            <div class="about__card-label">Illiko Design</div>
+            <div class="about__card-content">
+              <div class="about__monogram">ID</div>
+              <div class="about__tagline">Creative Agency</div>
+            </div>
+          </div>
+          <div class="about__card about__card--floating about__card--floating-1">
+            <span class="about__card-icon">🎨</span>
+            <span>Design premium</span>
+          </div>
+          <div class="about__card about__card--floating about__card--floating-2">
+            <span class="about__card-icon">⚡</span>
+            <span>Livraison rapide</span>
+          </div>
+          <div class="about__card about__card--floating about__card--floating-3">
+            <span class="about__card-icon">✅</span>
+            <span>Satisfaction garantie</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       TESTIMONIALS
+  ═══════════════════════════════════════ -->
+  <section class="testimonials section section--dark" id="testimonials" aria-labelledby="testimonialsTitle">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Ce que disent nos clients</span>
+        <h2 class="section-title" id="testimonialsTitle">Témoignages <span class="gradient-text">clients</span></h2>
+      </div>
+
+      <div class="testimonials__grid">
+
+        <article class="testimonial-card reveal" data-delay="0">
+          <div class="testimonial-card__stars" aria-label="5 étoiles sur 5">
+            <span aria-hidden="true">★★★★★</span>
+          </div>
+          <blockquote class="testimonial-card__quote">
+            "Illiko Design a transformé notre identité visuelle. Le logo est exactement ce que nous voulions — moderne, fort et mémorable. Livré en 48h !"
+          </blockquote>
+          <div class="testimonial-card__author">
+            <div class="testimonial-card__avatar" aria-hidden="true">AM</div>
+            <div>
+              <strong class="testimonial-card__name">Aminata M.</strong>
+              <span class="testimonial-card__role">CEO, AfroTech Solutions</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="testimonial-card reveal" data-delay="150">
+          <div class="testimonial-card__stars" aria-label="5 étoiles sur 5">
+            <span aria-hidden="true">★★★★★</span>
+          </div>
+          <blockquote class="testimonial-card__quote">
+            "La plaque de notre cabinet est superbe. Professionnelle, claire, impactante. Nos clients la remarquent dès l'entrée. Je recommande vivement !"
+          </blockquote>
+          <div class="testimonial-card__author">
+            <div class="testimonial-card__avatar" aria-hidden="true">DK</div>
+            <div>
+              <strong class="testimonial-card__name">Dr. Kouyaté</strong>
+              <span class="testimonial-card__role">Médecin généraliste</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="testimonial-card reveal" data-delay="300">
+          <div class="testimonial-card__stars" aria-label="5 étoiles sur 5">
+            <span aria-hidden="true">★★★★★</span>
+          </div>
+          <blockquote class="testimonial-card__quote">
+            "Notre charte graphique est parfaite. Illiko Design a saisi notre vision mieux que nous. Les flyers ont tout de suite boosté nos ventes."
+          </blockquote>
+          <div class="testimonial-card__author">
+            <div class="testimonial-card__avatar" aria-hidden="true">SB</div>
+            <div>
+              <strong class="testimonial-card__name">Seydou B.</strong>
+              <span class="testimonial-card__role">Gérant, SB Boutique</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="testimonial-card reveal" data-delay="0">
+          <div class="testimonial-card__stars" aria-label="5 étoiles sur 5">
+            <span aria-hidden="true">★★★★★</span>
+          </div>
+          <blockquote class="testimonial-card__quote">
+            "Service rapide, équipe à l'écoute et résultat au-delà de mes attentes. Mon logo est reconnu partout maintenant. Merci Illiko !"
+          </blockquote>
+          <div class="testimonial-card__author">
+            <div class="testimonial-card__avatar" aria-hidden="true">FC</div>
+            <div>
+              <strong class="testimonial-card__name">Fatoumata C.</strong>
+              <span class="testimonial-card__role">Styliste indépendante</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="testimonial-card reveal" data-delay="150">
+          <div class="testimonial-card__stars" aria-label="5 étoiles sur 5">
+            <span aria-hidden="true">★★★★★</span>
+          </div>
+          <blockquote class="testimonial-card__quote">
+            "Des cartes de visite élégantes et pro. Tout le monde me demande où je les ai faites. Rapport qualité-prix imbattable et délai express !"
+          </blockquote>
+          <div class="testimonial-card__author">
+            <div class="testimonial-card__avatar" aria-hidden="true">IB</div>
+            <div>
+              <strong class="testimonial-card__name">Ibrahim B.</strong>
+              <span class="testimonial-card__role">Architecte</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="testimonial-card reveal" data-delay="300">
+          <div class="testimonial-card__stars" aria-label="5 étoiles sur 5">
+            <span aria-hidden="true">★★★★★</span>
+          </div>
+          <blockquote class="testimonial-card__quote">
+            "Illiko Design a créé notre branding de A à Z. Cohérence parfaite sur tous nos supports. C'est une vraie agence de niveau international !"
+          </blockquote>
+          <div class="testimonial-card__author">
+            <div class="testimonial-card__avatar" aria-hidden="true">ML</div>
+            <div>
+              <strong class="testimonial-card__name">Mariama L.</strong>
+              <span class="testimonial-card__role">Fondatrice, ML Events</span>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       CONTACT
+  ═══════════════════════════════════════ -->
+  <section class="contact section" id="contact" aria-labelledby="contactTitle">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Commençons</span>
+        <h2 class="section-title" id="contactTitle">Votre projet <span class="gradient-text">commence ici</span></h2>
+        <p class="section-subtitle">Répondez en moins de 24h. Devis gratuit et sans engagement.</p>
+      </div>
+
+      <div class="contact__inner">
+
+        <div class="contact__info reveal">
+          <div class="contact__method">
+            <div class="contact__method-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+                <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/>
+                <path d="M12 0C5.374 0 0 5.373 0 12c0 2.107.549 4.09 1.508 5.814L.057 23.997l6.305-1.654A11.954 11.954 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.817 9.817 0 01-5.004-1.369l-.359-.213-3.741.981.998-3.648-.234-.374A9.822 9.822 0 012.182 12C2.182 6.567 6.567 2.182 12 2.182S21.818 6.567 21.818 12 17.433 21.818 12 21.818z"/>
+              </svg>
+            </div>
+            <div>
+              <strong>WhatsApp (réponse express)</strong>
+              <a href="https://wa.me/VOTRE_NUMERO?text=Bonjour%20Illiko%20Design%2C%20je%20voudrais%20un%20devis" class="contact__method-link" id="whatsappContactLink" target="_blank" rel="noopener noreferrer">Écrire sur WhatsApp</a>
+            </div>
+          </div>
+
+          <div class="contact__method">
+            <div class="contact__method-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" xmlns="http://www.w3.org/2000/svg">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                <polyline points="22,6 12,13 2,6"/>
+              </svg>
+            </div>
+            <div>
+              <strong>Email</strong>
+              <a href="mailto:contact@illikodesign.com" class="contact__method-link" id="contactEmailLink">contact@illikodesign.com</a>
+            </div>
+          </div>
+
+          <div class="contact__method">
+            <div class="contact__method-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="12" cy="12" r="10"/>
+                <polyline points="12,6 12,12 16,14"/>
+              </svg>
+            </div>
+            <div>
+              <strong>Délai de réponse</strong>
+              <span>Moins de 24h (souvent 1h)</span>
+            </div>
+          </div>
+        </div>
+
+        <form class="contact__form reveal reveal--right" id="contactForm" novalidate aria-label="Formulaire de contact">
+          <div class="form-row">
+            <div class="form-field">
+              <label for="contactName" class="form-label">Nom complet <span aria-hidden="true">*</span></label>
+              <input
+                type="text"
+                id="contactName"
+                name="name"
+                class="form-input"
+                placeholder="Votre nom"
+                autocomplete="name"
+                required
+                aria-required="true"
+                aria-describedby="contactNameError"
+              />
+              <span class="form-error" id="contactNameError" role="alert" aria-live="polite"></span>
+            </div>
+            <div class="form-field">
+              <label for="contactEmail" class="form-label">Email <span aria-hidden="true">*</span></label>
+              <input
+                type="email"
+                id="contactEmail"
+                name="email"
+                class="form-input"
+                placeholder="votre@email.com"
+                autocomplete="email"
+                required
+                aria-required="true"
+                aria-describedby="contactEmailError"
+              />
+              <span class="form-error" id="contactEmailError" role="alert" aria-live="polite"></span>
+            </div>
+          </div>
+
+          <div class="form-field">
+            <label for="contactService" class="form-label">Service souhaité</label>
+            <select id="contactService" name="service" class="form-input form-select">
+              <option value="">Choisir un service…</option>
+              <option value="logo">Création de logo</option>
+              <option value="plaque">Plaque / Enseigne</option>
+              <option value="branding">Branding complet</option>
+              <option value="print">Flyers / Cartes de visite</option>
+              <option value="custom">Sur mesure</option>
+            </select>
+          </div>
+
+          <div class="form-field">
+            <label for="contactMessage" class="form-label">Message <span aria-hidden="true">*</span></label>
+            <textarea
+              id="contactMessage"
+              name="message"
+              class="form-input form-textarea"
+              rows="4"
+              placeholder="Décrivez votre projet…"
+              required
+              aria-required="true"
+              aria-describedby="contactMessageError"
+            ></textarea>
+            <span class="form-error" id="contactMessageError" role="alert" aria-live="polite"></span>
+          </div>
+
+          <button type="submit" class="btn btn--primary btn--full" id="contactSubmit">
+            <span class="btn__text">Envoyer ma demande</span>
+            <span class="btn__loading" aria-hidden="true" hidden>Envoi en cours…</span>
+            <svg class="btn__arrow" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M10.293 3.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z" clip-rule="evenodd"/></svg>
+          </button>
+
+          <p class="form-note">En soumettant, vous acceptez que nous vous contactions pour votre projet. Aucun spam.</p>
+          <div class="form-success" id="formSuccess" role="alert" aria-live="polite" hidden>
+            <span>✅</span>
+            <strong>Message envoyé !</strong> Nous vous répondons sous 24h.
+          </div>
+        </form>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       FOOTER
+  ═══════════════════════════════════════ -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer__inner">
+        <div class="footer__brand">
+          <a href="#hero" class="nav__logo" aria-label="Illiko Design — Retour en haut">
+            <span class="nav__logo-text">ILLIKO</span>
+            <span class="nav__logo-dot"></span>
+            <span class="nav__logo-sub">DESIGN</span>
+          </a>
+          <p class="footer__tagline">Créations visuelles premium<br />qui marquent les esprits.</p>
+        </div>
+
+        <nav class="footer__nav" aria-label="Navigation footer">
+          <strong class="footer__nav-title">Navigation</strong>
+          <ul>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#portfolio">Portfolio</a></li>
+            <li><a href="#about">À propos</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+
+        <div class="footer__contact">
+          <strong class="footer__nav-title">Contact</strong>
+          <a href="https://wa.me/VOTRE_NUMERO" id="footerWhatsapp" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+          <a href="mailto:contact@illikodesign.com" id="footerEmail">contact@illikodesign.com</a>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <p>© <span id="footerYear"></span> Illiko Design. Tous droits réservés.</p>
+        <p>Fait avec <span aria-label="amour">❤️</span> par Illiko Design</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ═══════════════════════════════════════
+       WHATSAPP FLOATING BUTTON
+  ═══════════════════════════════════════ -->
+  <div class="wa-fab" id="waFab" aria-label="Contact WhatsApp" role="region">
+    <button class="wa-fab__toggle" id="waFabToggle" aria-label="Ouvrir le menu WhatsApp" aria-expanded="false" aria-controls="waFabMenu">
+      <svg class="wa-fab__icon wa-fab__icon--wa" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+        <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/>
+        <path d="M12 0C5.374 0 0 5.373 0 12c0 2.107.549 4.09 1.508 5.814L.057 23.997l6.305-1.654A11.954 11.954 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.817 9.817 0 01-5.004-1.369l-.359-.213-3.741.981.998-3.648-.234-.374A9.822 9.822 0 012.182 12C2.182 6.567 6.567 2.182 12 2.182S21.818 6.567 21.818 12 17.433 21.818 12 21.818z"/>
+      </svg>
+      <svg class="wa-fab__icon wa-fab__icon--close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+        <line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/>
+      </svg>
+    </button>
+
+    <ul class="wa-fab__menu" id="waFabMenu" role="menu" aria-label="Options WhatsApp">
+      <li role="none">
+        <a href="#" class="wa-fab__item" role="menuitem" data-message="Bonjour Illiko Design, je souhaite obtenir un devis pour mon projet.">
+          <span class="wa-fab__item-icon" aria-hidden="true">💬</span>
+          <span class="wa-fab__item-label">Demande de devis</span>
+        </a>
+      </li>
+      <li role="none">
+        <a href="#" class="wa-fab__item" role="menuitem" data-message="Bonjour Illiko Design, je souhaite commander un logo pour mon entreprise.">
+          <span class="wa-fab__item-icon" aria-hidden="true">✨</span>
+          <span class="wa-fab__item-label">Commander un logo</span>
+        </a>
+      </li>
+      <li role="none">
+        <a href="#" class="wa-fab__item" role="menuitem" data-message="Bonjour Illiko Design, je suis intéressé(e) par un branding complet pour ma marque.">
+          <span class="wa-fab__item-icon" aria-hidden="true">🎨</span>
+          <span class="wa-fab__item-label">Branding complet</span>
+        </a>
+      </li>
+      <li role="none">
+        <a href="#" class="wa-fab__item" role="menuitem" data-message="Bonjour Illiko Design, j'ai besoin de flyers ou supports print pour mon activité.">
+          <span class="wa-fab__item-icon" aria-hidden="true">🖨️</span>
+          <span class="wa-fab__item-label">Flyers & Print</span>
+        </a>
+      </li>
+    </ul>
+  </div>
+
+  <!-- ═══════════════════════════════════════
+       LIGHTBOX
+  ═══════════════════════════════════════ -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Aperçu du projet" hidden>
+    <button class="lightbox__close" id="lightboxClose" aria-label="Fermer l'aperçu">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+        <line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/>
+      </svg>
+    </button>
+    <button class="lightbox__nav lightbox__nav--prev" id="lightboxPrev" aria-label="Projet précédent">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="15,18 9,12 15,6"/></svg>
+    </button>
+    <div class="lightbox__content" id="lightboxContent" tabindex="0"></div>
+    <button class="lightbox__nav lightbox__nav--next" id="lightboxNext" aria-label="Projet suivant">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="9,18 15,12 9,6"/></svg>
+    </button>
+    <div class="lightbox__backdrop" id="lightboxBackdrop" aria-hidden="true"></div>
+  </div>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
