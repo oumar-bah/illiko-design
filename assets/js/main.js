@@ -208,13 +208,6 @@ function initPortfolioFilters() {
 
   if (!filters.length || !items.length) return;
 
-  const categoryMap = {
-    logo:     'Logo',
-    branding: 'Branding',
-    print:    'Print',
-    plaque:   'Plaque',
-  };
-
   filters.forEach(btn => {
     btn.addEventListener('click', () => {
       const filter = btn.dataset.filter;
@@ -230,13 +223,8 @@ function initPortfolioFilters() {
       // Show/hide items
       items.forEach(item => {
         const cat = item.dataset.category;
-        const show = filter === 'all' || categoryMap[filter] === portfolioData[parseInt(item.querySelector('[data-index]')?.dataset.index ?? '-1')]?.category || (filter !== 'all' && cat === filter);
-
-        if (filter === 'all' || cat === filter) {
-          item.classList.remove('hidden');
-        } else {
-          item.classList.add('hidden');
-        }
+        const isVisible = filter === 'all' || cat === filter;
+        item.classList.toggle('hidden', !isVisible);
       });
     });
   });
@@ -492,9 +480,6 @@ function initContactForm() {
       el.classList.toggle('error', !!err);
       if (err) {
         valid = false;
-        if (valid === false && el === Object.values(fields).find(f => validate(f.el?.value))?.el) {
-          el.focus();
-        }
       }
     });
 
